@@ -1,0 +1,96 @@
+/* ---------- Paleta de Cores ---------- */
+:root {
+  --azul-escuro: #264653;
+  --verde-azulado: #2A9D8F;
+  --amarelo-mostarda: #E9C46A;
+  --laranja-queimado: #F4A261;
+  --laranja-avermelhado: #E76F51;
+}
+
+/* ---------- Estilo Global ---------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  background: var(--amarelo-mostarda);
+  color: #fff;
+}
+
+a {
+  color: var(--amarelo-mostarda);
+  text-decoration: none;
+  font-weight: bold;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+header {
+  background: var(--azul-escuro);
+  padding: 20px;
+  text-align: center;
+}
+header h1 {
+  color: var(--amarelo-mostarda);
+}
+
+section {
+  background: var(--verde-azulado);
+  padding: 20px;
+}
+section h2 {
+  color: var(--amarelo-mostarda);
+  margin-bottom: 10px;
+}
+
+aside {
+  background: var(--laranja-queimado);
+  padding: 20px;
+}
+aside h3 {
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+footer {
+  background: var(--laranja-avermelhado);
+  text-align: center;
+  padding: 15px;
+  font-weight: bold;
+}
+
+/* ---------- Botões ---------- */
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: var(--amarelo-mostarda);
+  color: var(--azul-escuro);
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin-top: 10px;
+}
+.btn:hover {
+  background: var(--laranja-queimado);
+  color: #fff;
+}
+
+/* ---------- Layout Responsivo ---------- */
+main {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+@media (max-width: 768px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+}
